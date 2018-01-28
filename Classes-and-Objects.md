@@ -71,3 +71,6 @@ OuterClass.InnerClass innerObject = outerObject.new InnerClass();
 ```
 
 * Non-static nested classes (inner classes) have access to other members of the enclosing class, even if they are declared private.
+* There are 2 type : 
+  - Local class
+  - Anonymous class 
