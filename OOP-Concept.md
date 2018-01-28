@@ -1,0 +1,16 @@
+###  Object 
+* Real world object have state and behavior.
+* Software object have field and method.
+* Hiding internal state and requiring all interaction to be performed through an object's methods is known as data encapsulation.
+
+### Class 
+* A class is the blueprint from which individual objects are created
+
+### Inheritance
+* Allows classes to inherit commonly used state and behavior from other classes.
+
+### Interface
+* Group of related methods with empty bodies
+
+### Package
+* Namespace that organizes a set of related classes and interfaces.
