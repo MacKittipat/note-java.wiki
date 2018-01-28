@@ -16,9 +16,9 @@ Naming :
 * byte
 * short
 * int
-* long
-* float
-* double
+* long : `L`
+* float : `F`
+* double : `D`
 * boolean
 * char
 
