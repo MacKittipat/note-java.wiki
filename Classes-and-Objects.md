@@ -38,3 +38,36 @@ static {
     // whatever code is needed for initialization goes here
 }
 ```
+
+### Nested Class
+
+* Define a class within another class
+
+```java
+class OuterClass {
+    ...
+    class NestedClass {
+        ...
+    }
+}
+```
+
+* There are 2 type : 
+  - Static nested classes
+  - Non-static nested classes are called inner classes
+
+### Static nested classes
+
+```java
+OuterClass.StaticNestedClass nestedObject = new OuterClass.StaticNestedClass();
+```
+
+* Static nested classes do not have access to other members of the enclosing class.
+
+### Inner classes
+
+```java
+OuterClass.InnerClass innerObject = outerObject.new InnerClass();
+```
+
+* Non-static nested classes (inner classes) have access to other members of the enclosing class, even if they are declared private.
