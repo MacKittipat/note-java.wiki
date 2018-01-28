@@ -62,7 +62,7 @@ class OuterClass {
 OuterClass.StaticNestedClass nestedObject = new OuterClass.StaticNestedClass();
 ```
 
-* Static nested classes do not have access to other members of the enclosing class.
+* Static nested classes do not have access to other members of the enclosing class but have access to static member of the enclosing class.
 
 ### Inner classes
 
