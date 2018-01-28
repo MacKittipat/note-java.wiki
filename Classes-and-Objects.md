@@ -10,3 +10,13 @@
 ```java
 static final double PI = 3.141592653589793;
 ```
+
+### Initializing Fields
+* Static Initialization Blocks
+* A class can have any number of static initialization blocks, and they can appear anywhere in the class body.
+* The runtime system guarantees that static initialization blocks are called in the order that they appear in the source code.
+```java
+static {
+    // whatever code is needed for initialization goes here
+}
+```
