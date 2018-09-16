@@ -8,6 +8,7 @@ Cannot contain duplicate elements.
 
 * HashSet : Fastest but offers no ordering guarantees.
 * TreeSet : Orders its elements based on their values.
+* LinkedHashSet : Order in which elements were inserted into the set (insertion-order).
 
 ## List 
 
