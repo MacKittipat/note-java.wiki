@@ -53,4 +53,4 @@ long -> float
 long -> double 
 ```
 
-The rest of conversion will required explicit casting
+The rest of conversion require explicit casting
