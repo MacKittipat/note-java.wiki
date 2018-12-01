@@ -17,8 +17,8 @@ Naming :
 * short
 * int
 * long : `l`, `L`
-* float : `F`
-* double : `D`
+* float : `f`, `F`
+* double : `d`, `D`
 * boolean
 * char
 
