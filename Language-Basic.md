@@ -37,7 +37,7 @@ Naming :
 
 ### Numeric conversion
 
-Below data type can convert without data loss
+Below data type can convert without data loss.
 
 ```
 byte -> short -> int -> long
@@ -53,4 +53,9 @@ long -> float
 long -> double 
 ```
 
-The rest of conversion require explicit casting
+The rest of conversion require explicit casting.
+
+```
+int i = 1;
+short s = (short) i;
+```
