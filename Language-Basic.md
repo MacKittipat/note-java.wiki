@@ -25,6 +25,9 @@ Naming :
 ### String 
 * Immutable, which means that once created, their values cannot be changed.
 
+### Constants
+* Use `final` to denote a constant
+
 ### Default Values
 * Fields that are declared but not initialized will be set to a reasonable default by the compiler.
 * The default will be zero or null, depending on the data type.
