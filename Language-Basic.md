@@ -9,8 +9,7 @@ Variables kinds :
 Naming : 
 * Case-Sensitive
 * An unlimited-length sequence of Unicode letters and digits. 
-* Beginning with a letter, the dollar sign "$", or the underscore character "_". 
-* Subsequent characters may be letters, digits, dollar signs, or underscore characters.
+* Beginning with a letter. Subsequent characters may be letters, digits, dollar signs, or underscore characters.
 
 ### Primitive Data Types
 * byte
