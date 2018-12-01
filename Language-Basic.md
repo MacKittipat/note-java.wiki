@@ -25,7 +25,8 @@ Naming :
 * Immutable, which means that once created, their values cannot be changed.
 
 ### Constants
-* Use `final` to denote a constant
+* Use `final` to denote a constant.
+* `final` indicate that you can assign to variable once.
 
 ### Default Values
 * Fields that are declared but not initialized will be set to a reasonable default by the compiler.
