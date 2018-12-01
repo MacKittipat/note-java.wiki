@@ -32,3 +32,6 @@ Naming :
 * Fields that are declared but not initialized will be set to a reasonable default by the compiler.
 * The default will be zero or null, depending on the data type.
 * Local variables does not have default value.
+
+### Operator
+`+` , `-` , `*` , `/` , `%` (Modulus)
