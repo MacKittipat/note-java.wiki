@@ -34,3 +34,23 @@ Naming :
 
 ### Operator
 `+` , `-` , `*` , `/` , `%` (Modulus)
+
+### Numeric conversion
+
+Below data type can convert without data loss
+
+```
+byte -> short -> int -> long
+int -> double
+float -> double
+```
+
+Below data type conversion may lose precision.
+
+```
+int -> float
+long -> float
+long -> double 
+```
+
+The rest will request explicit casting
