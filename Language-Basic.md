@@ -1,10 +1,10 @@
 ### Variable
 
 Variables kinds : 
-* Instance Variables (Non-Static Fields) : Values are unique to each instance of a class.
-* Class Variables (Static Fields) : There is exactly one copy of this variable in existence, regardless of how many times the class has been instantiated.
 * Local Variables
 * Parameters
+* Instance Variables (Non-Static Fields) : Values are unique to each instance of a class.
+* Class Variables (Static Fields) : There is exactly one copy of this variable in existence, regardless of how many times the class has been instantiated.
 
 Naming : 
 * Case-Sensitive
@@ -46,6 +46,11 @@ int -> double
 float -> double
 ```
 
+```java
+int i = 100;
+double d = i;
+```
+
 Below data type conversion may lose precision.
 
 ```
@@ -54,9 +59,14 @@ long -> float
 long -> double 
 ```
 
+```java
+int i = 100;
+float f = i;
+```
+
 The rest of conversion require explicit casting.
 
-```
-int i = 1;
+```java
+int i = 100;
 short s = (short) i;
 ```
