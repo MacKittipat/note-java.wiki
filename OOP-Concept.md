@@ -14,3 +14,9 @@
 
 ### Package
 * Namespace that organizes a set of related classes and interfaces.
+
+### Principles 
+
+1. Encapsulation
+2. Inheritance
+3. Polymorphism
