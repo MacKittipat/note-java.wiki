@@ -74,3 +74,9 @@ OuterClass.InnerClass innerObject = outerObject.new InnerClass();
 * There are 2 type : 
   - Local class
   - Anonymous class 
+
+### Overload
+ - Method have difference signature. method name and parameter.
+
+### Override
+ - Extend method from parent class.
