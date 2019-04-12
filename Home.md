@@ -2,3 +2,4 @@
 * https://github.com/MacKittipat/note-java/wiki/OOP-Concept
 * https://github.com/MacKittipat/note-java/wiki/Classes-and-Objects
 * https://github.com/MacKittipat/note-java/wiki/Collection
+* https://github.com/MacKittipat/note-java/wiki/Exception
