@@ -1,5 +1,7 @@
-* Stack
-* Heap
+## Memory Type
+
+* Stack : Store primitive variable and variable that reference to object in Heap.
+* Heap : Store objects.
 
 ## Memory Leak
 
