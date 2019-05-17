@@ -1,0 +1,7 @@
+# Memory 
+* Stack
+* Heap
+
+## Memory Leak
+
+Scenario that occurs when objects are no longer being used by the application, but the Garbage Collector is unable to remove them from working memory – because they're still being referenced.
