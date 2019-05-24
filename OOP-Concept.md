@@ -20,3 +20,6 @@
 1. Encapsulation
 2. Inheritance
 3. Polymorphism
+
+# Object equals() and hashcode()
+https://howtodoinjava.com/java/basics/java-hashcode-equals-methods/
