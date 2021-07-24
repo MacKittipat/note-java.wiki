@@ -4,6 +4,7 @@
 
 ## Synchronization
 * Once a thread is inside a synchronized method, no other thread can call any other synchronized method on the same object.
+* Guarantee only one thread can execute code.
 
 ## Create Thread
 * Extend Thread class.
