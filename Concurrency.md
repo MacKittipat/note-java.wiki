@@ -12,3 +12,6 @@
 
 ## Dead Lock
 * Error when 2 or more thread are blocked and waiting for each other.
+
+## Thread Safe
+* Thread safe code is code that will work even if many Threads are executing it simultaneously.
