@@ -15,3 +15,4 @@
 
 ## Thread Safe
 * Thread safe code is code that will work even if many Threads are executing it simultaneously.
+* A class is thread-safe if it behaves correctly when accessed from multiple threads
