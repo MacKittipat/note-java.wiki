@@ -9,3 +9,6 @@
 ## Create Thread
 * Extend Thread class.
 * Implement Runnable interface and instantiate an object of type Thread.
+
+## Dead Lock
+* Error when 2 or more thread are blocked and waiting for each other.
