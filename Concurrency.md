@@ -1,4 +1,5 @@
 ## Multithreaded
+* Programs that can run more than one thread at once.
 * Process based, allows computer to run two or more programs concurrently.
 * Thread based, a single program can perform two or more tasks simultaneously.
 
