@@ -1,7 +1,7 @@
 ## Multithreaded
 * Programs that can run more than one thread at once.
-* Process based, allows computer to run two or more programs concurrently.
-* Thread based, a single program can perform two or more tasks simultaneously.
+  * Process based, allows computer to run two or more programs concurrently.
+  * Thread based, a single program can perform two or more tasks simultaneously.
 
 ## Synchronization
 * Once a thread is inside a synchronized method, no other thread can call any other synchronized method on the same object.
