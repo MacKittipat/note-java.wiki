@@ -18,9 +18,9 @@
 * Thread safe code is code that will work even if many Threads are executing it simultaneously.
 * A class is thread-safe if it behaves correctly when accessed from multiple threads
 
-## Executor Framework
-* Create, terminate and manage Thread are expensive. 
-
 ## Thread Pool
-* Thread Pool are created when application start. It reduce overhead when create Thread.
 * Thread Pool is a collection of pre-initialized threads. 
+* Thread Pool are created when application start. It reduce overhead when create Thread.
+
+## Executor 
+* Use for create Thread Pool
