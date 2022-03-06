@@ -76,7 +76,7 @@ OuterClass.InnerClass innerObject = outerObject.new InnerClass();
   - Anonymous class 
 
 ### Overload
- - Method have difference signature that is method name and parameter.
+ - Method have difference signature that is method name are the same but parameter list are different.
 
 ### Override
  - Extend method from parent class.
