@@ -24,3 +24,6 @@
 
 ## Executor 
 * Use for create Thread Pool
+
+## References :
+* https://www.callicoder.com/java-concurrency-multithreading-basics/
