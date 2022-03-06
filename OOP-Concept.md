@@ -22,4 +22,14 @@
 3. Polymorphism
 
 # Object equals() and hashcode()
+* If two objects are equal according to the equals() method, then calling the hashCode() on each of the two objects must produce the same integer result
+
+### equals()
+* Verifies the equality of two objects.
+* Two objects will be the same only if stored in the same memory location.
+
+### hashcode() 
+* Returns a unique integer value for the object in runtime
+
+## References : 
 https://howtodoinjava.com/java/basics/java-hashcode-equals-methods/
