@@ -64,7 +64,10 @@ int i = 100;
 float f = i;
 ```
 
-The rest of conversion require explicit casting.
+The rest of conversion require explicit casting. 
+Assign a value of larger data type to a smaller data type require explicit type casting : 
+
+`double -> float -> long -> int -> short -> byte`
 
 ```java
 int i = 100;
