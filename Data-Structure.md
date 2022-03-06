@@ -1,4 +1,4 @@
-## Set 
+### Set 
 
 Cannot contain duplicate elements.
 
@@ -8,7 +8,7 @@ Cannot contain duplicate elements.
 * TreeSet : Orders its elements based on their values.
 * LinkedHashSet : Order in which elements were inserted into the set (insertion-order).
 
-## List 
+### List 
 
 May contain duplicate elements.
 
@@ -17,7 +17,7 @@ May contain duplicate elements.
 * ArrayList : An indexed sequence that grows and shrinks dynamically.
 * LinkedList : An ordered sequence that allows efficient insertion and removal at any location.
 
-## Map 
+### Map 
 
 Object that maps keys to values. A map cannot contain duplicate keys.
 
