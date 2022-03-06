@@ -22,8 +22,8 @@ Naming :
 * char
 
 ### String 
-* Immutable if create String with literal `String hello = "Hello"`, which means that once created, their values cannot be changed.
-* The String objects are cached in the String pool, and it makes the String immutable 
+* Immutable, which means that once created, their values cannot be changed.
+* When we use double quotes to create a String, it first looks for String with the same value in the String pool, if found it just returns the reference else it creates a new String in the pool and then returns the reference.
 * Benefits : 
   * Reduce memory usage. When String is created, it will be stored in String Pool. If create the same string, Java takes a reference from the pool and doesn’t create a new object.
   * Thread Safe because it's immutable.
