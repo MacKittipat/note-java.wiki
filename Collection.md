@@ -16,8 +16,8 @@ May contain duplicate elements.
 
 **Implementations**
 
-* ArrayList : 
-* LinkedList : 
+* ArrayList : Faster in storing and accessing data.
+* LinkedList : Faster in manipulation of data.
 
 ## Map 
 
