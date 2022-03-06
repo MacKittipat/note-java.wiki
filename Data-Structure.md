@@ -1,5 +1,3 @@
-# Data Structure
-
 ## Set 
 
 Cannot contain duplicate elements.
