@@ -1,4 +1,4 @@
-# Collection
+# Data Structure
 
 ## Set 
 
@@ -16,8 +16,8 @@ May contain duplicate elements.
 
 **Implementations**
 
-* ArrayList : Faster in storing and accessing data.
-* LinkedList : Faster in manipulation of data.
+* ArrayList : An indexed sequence that grows and shrinks dynamically.
+* LinkedList : An ordered sequence that allows efficient insertion and removal at any location.
 
 ## Map 
 
