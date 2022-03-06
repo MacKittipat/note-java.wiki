@@ -22,7 +22,11 @@ Naming :
 * char
 
 ### String 
-* Immutable, which means that once created, their values cannot be changed.
+* Immutable if create String with literal `String hello = "Hello"`, which means that once created, their values cannot be changed.
+* The String objects are cached in the String pool, and it makes the String immutable 
+* Benefits : 
+  * Reduce memory usage. When String is created, it will be stored in String Pool. If create the same string, Java takes a reference from the pool and doesn’t create a new object.
+  * Thread Safe because it's immutable.
 
 ### Constants
 * Use `final` to denote a constant.
