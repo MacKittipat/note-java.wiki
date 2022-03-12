@@ -21,6 +21,11 @@ Naming :
 * boolean
 * char
 
+### Wrapper Classes
+* Wrapper classes provide a way to use primitive data types as objects.
+* Autoboxing, The automatic conversion of primitive data type into its corresponding wrapper class
+* Unboxing, The automatic conversion of wrapper type into its corresponding primitive type
+
 ### String 
 * Immutable, which means that once created, their values cannot be changed.
 * When we use double quotes to create a String, it first looks for String with the same value in the String pool, if found it just returns the reference else it creates a new String in the pool and then returns the reference.
